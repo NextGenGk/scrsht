@@ -1,0 +1,6 @@
+pynput==1.7.7
+mss==9.0.2
+pillow==10.4.0
+requests==2.32.3
+win10toast==0.9
+python-dotenv==1.0.1
